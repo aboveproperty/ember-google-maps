@@ -57,7 +57,7 @@
     "ember-cli-babel": "^8.2.0",
     "ember-cli-htmlbars": "^6.3.0",
     "ember-cli-version-checker": "^5.1.2",
-    "ember-concurrency": "^3.1.1",
+    "ember-concurrency": "^4.0.6",
     "ember-modifier": "^4.2.0",
     "lodash": "^4.17.21",
     "tracked-maps-and-sets": "^3.0.2"
